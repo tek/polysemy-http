@@ -172,9 +172,9 @@ hls = {
 latest = {
   aeson = {
   meta = {
-    sha256 = "0kd3l4hkgvr9ihrv88mpy2nw02cc287g1zwi9imwj7d8n6ch6rzr";
+    sha256 = "1d34cwdmqx0g2ri64lnx5mkq7cl053pqa3wjq8dxjq2ng58jx6q1";
     url = "https://hackage.haskell.org";
-    ver = "2.3.2.0";
+    ver = "2.3.3.0";
   };
   drv = { mkDerivation, base, base-compat, base-orphans, base16-bytestring
 , bytestring, character-ps, containers, data-fix, deepseq, Diff
@@ -189,8 +189,8 @@ latest = {
 }:
 mkDerivation {
   pname = "aeson";
-  version = "2.3.2.0";
-  src = /nix/store/q1402a337yw6nh6yzmsc492sq6g1d4nd-source;
+  version = "2.3.3.0";
+  src = /nix/store/j1j3bqzn0fyxscnpdadbj0ia1f5wnwm5-source;
   libraryHaskellDepends = [
     base bytestring character-ps containers data-fix deepseq dlist
     exceptions hashable indexed-traversable integer-conversion
@@ -1007,17 +1007,17 @@ mkDerivation {
 ;
   network = {
   meta = {
-    sha256 = "1nzadrx8iawx941mba6zdw39v0v81xa81mv954dmxzb1378jsq59";
+    sha256 = "1j723ia6hvll81dvv4jkvrf0h149cpgf4yj8kglmllpxdmqd350y";
     url = "https://hackage.haskell.org";
-    ver = "3.2.14.0";
+    ver = "3.2.16.0";
   };
   drv = { mkDerivation, base, bytestring, deepseq, directory, hspec
 , hspec-discover, HUnit, lib, QuickCheck, stm, temporary
 }:
 mkDerivation {
   pname = "network";
-  version = "3.2.14.0";
-  src = /nix/store/pzhnq70pycxrmwqpxpggk32388sb74i7-source;
+  version = "3.2.16.0";
+  src = /nix/store/0ws68cwa30kc25212k9cs1lpcadd5s71-source;
   libraryHaskellDepends = [ base bytestring deepseq directory stm ];
   testHaskellDepends = [
     base bytestring directory hspec HUnit QuickCheck stm temporary
