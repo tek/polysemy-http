@@ -85,7 +85,7 @@
   };
   versions = {
     latest = {
-      aeson = "2.3.2.0";
+      aeson = "2.3.3.0";
       base = "4.20.0.0";
       case-insensitive = "1.2.2.0";
       exon = "1.7.3.0";
@@ -93,7 +93,7 @@
       http-client = "0.7.19";
       http-client-tls = "0.4.0";
       http-types = "0.12.6";
-      network = "3.2.14.0";
+      network = "3.2.16.0";
       polysemy = "1.9.2.0";
       polysemy-plugin = "0.4.6.0";
       prelate = "0.9.0.2";
@@ -153,8 +153,8 @@
   overrides = {
     latest = {
       aeson = {
-        version = "2.3.2.0";
-        hash = "0kd3l4hkgvr9ihrv88mpy2nw02cc287g1zwi9imwj7d8n6ch6rzr";
+        version = "2.3.3.0";
+        hash = "1d34cwdmqx0g2ri64lnx5mkq7cl053pqa3wjq8dxjq2ng58jx6q1";
         repo = "hackage.haskell.org";
       };
       base16 = {
@@ -301,8 +301,8 @@
         repo = "hackage.haskell.org";
       };
       network = {
-        version = "3.2.14.0";
-        hash = "1nzadrx8iawx941mba6zdw39v0v81xa81mv954dmxzb1378jsq59";
+        version = "3.2.16.0";
+        hash = "1j723ia6hvll81dvv4jkvrf0h149cpgf4yj8kglmllpxdmqd350y";
         repo = "hackage.haskell.org";
       };
       path = {
