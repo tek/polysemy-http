@@ -1007,17 +1007,17 @@ mkDerivation {
 ;
   network = {
   meta = {
-    sha256 = "1j723ia6hvll81dvv4jkvrf0h149cpgf4yj8kglmllpxdmqd350y";
+    sha256 = "0mqxhqzq24n1wi1iqmwsl23w29h3dn9ik4cn5zc7m6pak68dbpyk";
     url = "https://hackage.haskell.org";
-    ver = "3.2.16.0";
+    ver = "3.2.17.0";
   };
   drv = { mkDerivation, base, bytestring, deepseq, directory, hspec
 , hspec-discover, HUnit, lib, QuickCheck, stm, temporary
 }:
 mkDerivation {
   pname = "network";
-  version = "3.2.16.0";
-  src = /nix/store/0ws68cwa30kc25212k9cs1lpcadd5s71-source;
+  version = "3.2.17.0";
+  src = /nix/store/s8f50l459wgybr8s89yvkrqpcckjl7h4-source;
   libraryHaskellDepends = [ base bytestring deepseq directory stm ];
   testHaskellDepends = [
     base bytestring directory hspec HUnit QuickCheck stm temporary

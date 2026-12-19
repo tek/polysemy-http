@@ -93,7 +93,7 @@
       http-client = "0.7.19";
       http-client-tls = "0.4.0";
       http-types = "0.12.6";
-      network = "3.2.16.0";
+      network = "3.2.17.0";
       polysemy = "1.9.2.0";
       polysemy-plugin = "0.4.6.0";
       prelate = "0.9.0.2";
@@ -301,8 +301,8 @@
         repo = "hackage.haskell.org";
       };
       network = {
-        version = "3.2.16.0";
-        hash = "1j723ia6hvll81dvv4jkvrf0h149cpgf4yj8kglmllpxdmqd350y";
+        version = "3.2.17.0";
+        hash = "0mqxhqzq24n1wi1iqmwsl23w29h3dn9ik4cn5zc7m6pak68dbpyk";
         repo = "hackage.haskell.org";
       };
       path = {
