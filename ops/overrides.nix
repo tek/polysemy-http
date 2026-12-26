@@ -818,21 +818,20 @@ mkDerivation {
 ;
   http-semantics = {
   meta = {
-    sha256 = "0p9qb38z9khk91cy78lv8f66693xyxn9yy87mnwwpghaa7kk67df";
+    sha256 = "0vli62qlv0rbbv350whfjjxmi3c9harb38jpmf41ip2ch71z9wnw";
     url = "https://hackage.haskell.org";
-    ver = "0.4.0";
+    ver = "0.5.2";
   };
   drv = { mkDerivation, array, base, bytestring, case-insensitive
-, http-types, lib, network, network-byte-order, time-manager
-, utf8-string
+, http-types, lib, network, network-byte-order, stm, utf8-string
 }:
 mkDerivation {
   pname = "http-semantics";
-  version = "0.4.0";
-  src = /nix/store/35kaqbzwiimp8g5wrmr0kcb3sbzxrg6a-source;
+  version = "0.5.2";
+  src = /nix/store/vy20k553iq1qdgxhcnz70jkw0a6l1l07-source;
   libraryHaskellDepends = [
     array base bytestring case-insensitive http-types network
-    network-byte-order time-manager utf8-string
+    network-byte-order stm utf8-string
   ];
   homepage = "https://github.com/kazu-yamamoto/http-semantics";
   description = "HTTP semantics library";
@@ -870,34 +869,34 @@ mkDerivation {
 ;
   http2 = {
   meta = {
-    sha256 = "1wa88jb5hk64g4v320jsj4sfldcpwkjjvpxvxh30yvdmvraidq9x";
+    sha256 = "1bilbp3ykwh7iydrr0vr6zgv2k12fmswacdf0dvz34sf5qz06y2i";
     url = "https://hackage.haskell.org";
-    ver = "5.4.0";
+    ver = "5.5.4";
   };
   drv = { mkDerivation, aeson, aeson-pretty, array, async, base
 , base16-bytestring, bytestring, case-insensitive, containers
 , criterion, crypton, directory, filepath, Glob, hspec
 , hspec-discover, http-semantics, http-types, iproute, lib, network
 , network-byte-order, network-control, network-run, random, stm
-, text, time-manager, typed-process, unix-time
-, unordered-containers, utf8-string, vector
+, text, time-manager, typed-process, unordered-containers
+, utf8-string, vector
 }:
 mkDerivation {
   pname = "http2";
-  version = "5.4.0";
-  src = /nix/store/4pzq6yz3cn52w31fqnd99jx3fdxhrmrl-source;
+  version = "5.5.4";
+  src = /nix/store/r7qf86zq9k99ihn1sp5c5pcbsbcnhsk6-source;
   isLibrary = true;
   isExecutable = true;
   libraryHaskellDepends = [
-    array async base bytestring case-insensitive containers
-    http-semantics http-types iproute network network-byte-order
-    network-control stm time-manager unix-time utf8-string
+    array base bytestring case-insensitive containers http-semantics
+    http-types iproute network network-byte-order network-control stm
+    time-manager utf8-string
   ];
   testHaskellDepends = [
     aeson aeson-pretty async base base16-bytestring bytestring crypton
     directory filepath Glob hspec http-semantics http-types network
-    network-byte-order network-run random text typed-process
-    unordered-containers vector
+    network-byte-order network-run random stm text time-manager
+    typed-process unordered-containers vector
   ];
   testToolDepends = [ hspec-discover ];
   benchmarkHaskellDepends = [
@@ -1007,17 +1006,17 @@ mkDerivation {
 ;
   network = {
   meta = {
-    sha256 = "0mqxhqzq24n1wi1iqmwsl23w29h3dn9ik4cn5zc7m6pak68dbpyk";
+    sha256 = "1h3qskh4vpvikagj3kjgyvhlkj31d1d4aa0nabp46h95sfvjxkbj";
     url = "https://hackage.haskell.org";
-    ver = "3.2.17.0";
+    ver = "4.0.1.0";
   };
   drv = { mkDerivation, base, bytestring, deepseq, directory, hspec
 , hspec-discover, HUnit, lib, QuickCheck, stm, temporary
 }:
 mkDerivation {
   pname = "network";
-  version = "3.2.17.0";
-  src = /nix/store/s8f50l459wgybr8s89yvkrqpcckjl7h4-source;
+  version = "4.0.1.0";
+  src = /nix/store/wy4sk9ilm1y22zfn21fn7lk7bxyinldv-source;
   libraryHaskellDepends = [ base bytestring deepseq directory stm ];
   testHaskellDepends = [
     base bytestring directory hspec HUnit QuickCheck stm temporary
@@ -1025,6 +1024,46 @@ mkDerivation {
   testToolDepends = [ hspec-discover ];
   homepage = "https://github.com/haskell/network";
   description = "Low-level networking interface";
+  license = lib.licenses.bsd3;
+}
+;
+}
+;
+  network-byte-order = {
+  meta = {
+    sha256 = "1f30ibr76jjkgjga3yc2jvd3bm2k2b736nfi6l104c0mhrm8k7kj";
+    url = "https://hackage.haskell.org";
+    ver = "0.1.10";
+  };
+  drv = { mkDerivation, base, bytestring, lib }:
+mkDerivation {
+  pname = "network-byte-order";
+  version = "0.1.10";
+  src = /nix/store/86g895hzi7n5m2a2l7v9hfxnmk244drv-source;
+  libraryHaskellDepends = [ base bytestring ];
+  description = "Network byte order utilities";
+  license = lib.licenses.bsd3;
+}
+;
+}
+;
+  network-control = {
+  meta = {
+    sha256 = "0rnqm6q16r8xskx5ry4nwinpgnrbl46dd0n1bxsl4nzg7z12fxas";
+    url = "https://hackage.haskell.org";
+    ver = "0.2.0";
+  };
+  drv = { mkDerivation, base, hspec, hspec-discover, lib, pretty-simple
+, psqueues, QuickCheck, text, unix-time
+}:
+mkDerivation {
+  pname = "network-control";
+  version = "0.2.0";
+  src = /nix/store/cr1353wvl5lgm6rz1h8a52nz8z8sa4j4-source;
+  libraryHaskellDepends = [ base psqueues unix-time ];
+  testHaskellDepends = [ base hspec pretty-simple QuickCheck text ];
+  testToolDepends = [ hspec-discover ];
+  description = "Library to control network protocols";
   license = lib.licenses.bsd3;
 }
 ;
@@ -1346,19 +1385,19 @@ mkDerivation {
 ;
   recv = {
   meta = {
-    sha256 = "12cs8cibkx6mz6593x708j3wj4iv76ga90sc7v31bg0dzzgphpdd";
+    sha256 = "108cld1lip4yh3mwpmkbsfc5j5276ld8dqnkily4l2s80i6b5m91";
     url = "https://hackage.haskell.org";
-    ver = "0.1.2";
+    ver = "0.1.4";
   };
   drv = { mkDerivation, base, bytestring, hspec, hspec-discover, lib
-, network
+, network, stm
 }:
 mkDerivation {
   pname = "recv";
-  version = "0.1.2";
-  src = /nix/store/vq25grkjiv5w8a723md53zbaqbzn81sa-source;
-  libraryHaskellDepends = [ base bytestring network ];
-  testHaskellDepends = [ base bytestring hspec network ];
+  version = "0.1.4";
+  src = /nix/store/63qfp47dvpi20qz0n03s2mkn8nhys1n1-source;
+  libraryHaskellDepends = [ base bytestring network stm ];
+  testHaskellDepends = [ base bytestring hspec network stm ];
   testToolDepends = [ hspec-discover ];
   homepage = "http://github.com/yesodweb/wai";
   description = "Efficient network recv";
@@ -1555,22 +1594,22 @@ mkDerivation {
 ;
   simple-sendfile = {
   meta = {
-    sha256 = "0pwkrx671knwly65najq72jqg7h6nfkmf215jrb8bp8jj4g2vd14";
+    sha256 = "1bkmxsiawy7wlgksk06x4bvrh2riwlcp01fmgbma0im7dzybgwa6";
     url = "https://hackage.haskell.org";
-    ver = "0.2.32";
+    ver = "0.2.34";
   };
   drv = { mkDerivation, base, bytestring, conduit, conduit-extra, directory
 , easy-file, hspec, hspec-discover, HUnit, lib, network, process
-, resourcet, unix
+, resourcet, stm, unix
 }:
 mkDerivation {
   pname = "simple-sendfile";
-  version = "0.2.32";
-  src = /nix/store/g0mm1gqyrll58mmxd37vbkwdbnkaahja-source;
+  version = "0.2.34";
+  src = /nix/store/8w37plyx9zajjk3aqpaaks76qy920xc0-source;
   libraryHaskellDepends = [ base bytestring network unix ];
   testHaskellDepends = [
     base bytestring conduit conduit-extra directory easy-file hspec
-    HUnit network process resourcet
+    HUnit network process resourcet stm
   ];
   testToolDepends = [ hspec-discover ];
   description = "Cross platform library for the sendfile system call";
@@ -1693,16 +1732,17 @@ mkDerivation {
 ;
   time-manager = {
   meta = {
-    sha256 = "176y8svag2fbmvicxgxkhv36gbaak2id3zbwaf40sbaqgpgpy2xh";
+    sha256 = "10cdbvlrv2m99r2n2rnav5p33byv7qpzw4bwp1ijrnlgbv34f6xi";
     url = "https://hackage.haskell.org";
-    ver = "0.2.4";
+    ver = "0.5.4";
   };
-  drv = { mkDerivation, auto-update, base, containers, lib, stm }:
+  drv = { mkDerivation, base, containers, hspec, HUnit, lib, stm }:
 mkDerivation {
   pname = "time-manager";
-  version = "0.2.4";
-  src = /nix/store/cqg844kyfzasd4k75c5sh30gb705myx3-source;
-  libraryHaskellDepends = [ auto-update base containers stm ];
+  version = "0.5.4";
+  src = /nix/store/4j9d3c03q689l6afi8izwazl7wdq4p84-source;
+  libraryHaskellDepends = [ base containers stm ];
+  testHaskellDepends = [ base containers hspec HUnit stm ];
   homepage = "http://github.com/yesodweb/wai";
   description = "Scalable timer";
   license = lib.licenses.mit;
@@ -1872,9 +1912,9 @@ mkDerivation {
 ;
   warp = {
   meta = {
-    sha256 = "03sn2vjpy99xhkj7yi80hc00hr7aaskwjypv6crknj1arhc7h4pd";
+    sha256 = "06s9c4qk3gw7z1fvddy9qyskbsqgwig5d7jq9kn3mj4y6iwfj02d";
     url = "https://hackage.haskell.org";
-    ver = "3.4.16";
+    ver = "3.5.0";
   };
   drv = { mkDerivation, array, async, auto-update, base, bsb-http-chunked
 , bytestring, case-insensitive, containers, criterion, crypton-x509
@@ -1885,8 +1925,8 @@ mkDerivation {
 }:
 mkDerivation {
   pname = "warp";
-  version = "3.4.16";
-  src = /nix/store/z6dbar4cl8pyfb21336m65zb11qwzwfq-source;
+  version = "3.5.0";
+  src = /nix/store/8nfbr2cjvgxsrcf9nwwvf1iysawi1lml-source;
   libraryHaskellDepends = [
     async auto-update base bsb-http-chunked bytestring case-insensitive
     containers crypton-x509 hashable http-date http-semantics
