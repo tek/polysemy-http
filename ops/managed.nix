@@ -35,7 +35,7 @@
       };
       network = {
         lower = "3.1.2.9";
-        upper = "3.3";
+        upper = "4.1";
       };
       polysemy = {
         lower = "1.9.0.0";
@@ -79,7 +79,7 @@
       };
       warp = {
         lower = "3.3.21";
-        upper = "3.5";
+        upper = "3.6";
       };
     };
   };
@@ -93,7 +93,7 @@
       http-client = "0.7.19";
       http-client-tls = "0.4.0";
       http-types = "0.12.6";
-      network = "3.2.17.0";
+      network = "4.0.1.0";
       polysemy = "1.9.2.0";
       polysemy-plugin = "0.4.6.0";
       prelate = "0.9.0.2";
@@ -103,7 +103,7 @@
       tasty = "1.5.5";
       tasty-hedgehog = "1.4.0.2";
       time = "1.12.2";
-      warp = "3.4.16";
+      warp = "3.5.0";
     };
     lower = {
       aeson = "2.1.0.0";
@@ -264,8 +264,8 @@
         repo = "hackage.haskell.org";
       };
       http-semantics = {
-        version = "0.4.0";
-        hash = "0p9qb38z9khk91cy78lv8f66693xyxn9yy87mnwwpghaa7kk67df";
+        version = "0.5.2";
+        hash = "0vli62qlv0rbbv350whfjjxmi3c9harb38jpmf41ip2ch71z9wnw";
         repo = "hackage.haskell.org";
       };
       http-types = {
@@ -274,8 +274,8 @@
         repo = "hackage.haskell.org";
       };
       http2 = {
-        version = "5.4.0";
-        hash = "1wa88jb5hk64g4v320jsj4sfldcpwkjjvpxvxh30yvdmvraidq9x";
+        version = "5.5.4";
+        hash = "1bilbp3ykwh7iydrr0vr6zgv2k12fmswacdf0dvz34sf5qz06y2i";
         repo = "hackage.haskell.org";
       };
       incipit = {
@@ -301,8 +301,18 @@
         repo = "hackage.haskell.org";
       };
       network = {
-        version = "3.2.17.0";
-        hash = "0mqxhqzq24n1wi1iqmwsl23w29h3dn9ik4cn5zc7m6pak68dbpyk";
+        version = "4.0.1.0";
+        hash = "1h3qskh4vpvikagj3kjgyvhlkj31d1d4aa0nabp46h95sfvjxkbj";
+        repo = "hackage.haskell.org";
+      };
+      network-byte-order = {
+        version = "0.1.10";
+        hash = "1f30ibr76jjkgjga3yc2jvd3bm2k2b736nfi6l104c0mhrm8k7kj";
+        repo = "hackage.haskell.org";
+      };
+      network-control = {
+        version = "0.2.0";
+        hash = "0rnqm6q16r8xskx5ry4nwinpgnrbl46dd0n1bxsl4nzg7z12fxas";
         repo = "hackage.haskell.org";
       };
       path = {
@@ -362,8 +372,8 @@
         repo = "hackage.haskell.org";
       };
       recv = {
-        version = "0.1.2";
-        hash = "12cs8cibkx6mz6593x708j3wj4iv76ga90sc7v31bg0dzzgphpdd";
+        version = "0.1.4";
+        hash = "108cld1lip4yh3mwpmkbsfc5j5276ld8dqnkily4l2s80i6b5m91";
         repo = "hackage.haskell.org";
       };
       serialise = {
@@ -392,8 +402,8 @@
         repo = "hackage.haskell.org";
       };
       simple-sendfile = {
-        version = "0.2.32";
-        hash = "0pwkrx671knwly65najq72jqg7h6nfkmf215jrb8bp8jj4g2vd14";
+        version = "0.2.34";
+        hash = "1bkmxsiawy7wlgksk06x4bvrh2riwlcp01fmgbma0im7dzybgwa6";
         repo = "hackage.haskell.org";
       };
       streaming-commons = {
@@ -417,8 +427,8 @@
         repo = "hackage.haskell.org";
       };
       time-manager = {
-        version = "0.2.4";
-        hash = "176y8svag2fbmvicxgxkhv36gbaak2id3zbwaf40sbaqgpgpy2xh";
+        version = "0.5.4";
+        hash = "10cdbvlrv2m99r2n2rnav5p33byv7qpzw4bwp1ijrnlgbv34f6xi";
         repo = "hackage.haskell.org";
       };
       tls = {
@@ -447,8 +457,8 @@
         repo = "hackage.haskell.org";
       };
       warp = {
-        version = "3.4.16";
-        hash = "03sn2vjpy99xhkj7yi80hc00hr7aaskwjypv6crknj1arhc7h4pd";
+        version = "3.5.0";
+        hash = "06s9c4qk3gw7z1fvddy9qyskbsqgwig5d7jq9kn3mj4y6iwfj02d";
         repo = "hackage.haskell.org";
       };
       wide-word = {
