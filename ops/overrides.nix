@@ -1006,17 +1006,17 @@ mkDerivation {
 ;
   network = {
   meta = {
-    sha256 = "1h3qskh4vpvikagj3kjgyvhlkj31d1d4aa0nabp46h95sfvjxkbj";
+    sha256 = "0yi5pvh4dfvwl0mwzr6wc34vkc51lg17wrrvmc57an29w12y1dks";
     url = "https://hackage.haskell.org";
-    ver = "4.0.1.0";
+    ver = "4.0.4.0";
   };
   drv = { mkDerivation, base, bytestring, deepseq, directory, hspec
 , hspec-discover, HUnit, lib, QuickCheck, stm, temporary
 }:
 mkDerivation {
   pname = "network";
-  version = "4.0.1.0";
-  src = /nix/store/wy4sk9ilm1y22zfn21fn7lk7bxyinldv-source;
+  version = "4.0.4.0";
+  src = /nix/store/mcnxafyl16js3mai6wbihsbfx7h296k8-source;
   libraryHaskellDepends = [ base bytestring deepseq directory stm ];
   testHaskellDepends = [
     base bytestring directory hspec HUnit QuickCheck stm temporary
@@ -1912,9 +1912,9 @@ mkDerivation {
 ;
   warp = {
   meta = {
-    sha256 = "06s9c4qk3gw7z1fvddy9qyskbsqgwig5d7jq9kn3mj4y6iwfj02d";
+    sha256 = "1b0rlzrqv8f01z0p4f7i0q8lb7g28lsclaj312bl32rgr8356zd7";
     url = "https://hackage.haskell.org";
-    ver = "3.5.0";
+    ver = "3.5.2";
   };
   drv = { mkDerivation, array, async, auto-update, base, bsb-http-chunked
 , bytestring, case-insensitive, containers, criterion, crypton-x509
@@ -1925,8 +1925,8 @@ mkDerivation {
 }:
 mkDerivation {
   pname = "warp";
-  version = "3.5.0";
-  src = /nix/store/8nfbr2cjvgxsrcf9nwwvf1iysawi1lml-source;
+  version = "3.5.2";
+  src = /nix/store/lc378cvwphy8mf56nmdwcplx1hv30s6s-source;
   libraryHaskellDepends = [
     async auto-update base bsb-http-chunked bytestring case-insensitive
     containers crypton-x509 hashable http-date http-semantics
