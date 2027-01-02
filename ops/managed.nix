@@ -93,7 +93,7 @@
       http-client = "0.7.19";
       http-client-tls = "0.4.0";
       http-types = "0.12.6";
-      network = "4.0.1.0";
+      network = "4.0.4.0";
       polysemy = "1.9.2.0";
       polysemy-plugin = "0.4.6.0";
       prelate = "0.9.0.2";
@@ -103,7 +103,7 @@
       tasty = "1.5.5";
       tasty-hedgehog = "1.4.0.2";
       time = "1.12.2";
-      warp = "3.5.0";
+      warp = "3.5.2";
     };
     lower = {
       aeson = "2.1.0.0";
@@ -301,8 +301,8 @@
         repo = "hackage.haskell.org";
       };
       network = {
-        version = "4.0.1.0";
-        hash = "1h3qskh4vpvikagj3kjgyvhlkj31d1d4aa0nabp46h95sfvjxkbj";
+        version = "4.0.4.0";
+        hash = "0yi5pvh4dfvwl0mwzr6wc34vkc51lg17wrrvmc57an29w12y1dks";
         repo = "hackage.haskell.org";
       };
       network-byte-order = {
@@ -457,8 +457,8 @@
         repo = "hackage.haskell.org";
       };
       warp = {
-        version = "3.5.0";
-        hash = "06s9c4qk3gw7z1fvddy9qyskbsqgwig5d7jq9kn3mj4y6iwfj02d";
+        version = "3.5.2";
+        hash = "1b0rlzrqv8f01z0p4f7i0q8lb7g28lsclaj312bl32rgr8356zd7";
         repo = "hackage.haskell.org";
       };
       wide-word = {
